@@ -36,16 +36,18 @@ jobs:
       - run: ruff format --check .
       - name: Tests on SQLite
         run: pytest
-      - name: Tests on Postgres
-        run: TEST_DATABASE_URL=$POSTGRES pytest
+      # Before the tests, on an empty database: they leave templates behind.
       - name: Migrations match the models, and can be undone
         env:
           DEBUG: "true"
           DATABASE_URL: ${{ env.POSTGRES }}
         run: |
+          alembic upgrade head
           alembic check
           alembic downgrade base
           alembic upgrade head
+      - name: Tests on Postgres
+        run: TEST_DATABASE_URL=$POSTGRES pytest
       - name: Known vulnerabilities
         # CVE-2026-137940 has no fixed release yet. It needs ImageMath and a TIFF file:
         # this code never uses the first and refuses the second.

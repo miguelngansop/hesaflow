@@ -147,6 +147,8 @@ def _tenant(connection: sa.Connection) -> uuid.UUID | str:
 
 
 def downgrade() -> None:
+    # On Postgres, stops with a foreign key error while a workspace still has templates in
+    # these categories: its data is worth more than this undo.
     connection = op.get_bind()
     for name in ("document_templates", "template_categories"):
         table = sa.table(name, sa.column("tenant_id", sa.Uuid()))
