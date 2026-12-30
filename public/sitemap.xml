@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://hesaflow.softlydesign.com/</loc>
+  </url>
+  <url>
+    <loc>https://hesaflow.softlydesign.com/demo</loc>
+  </url>
+  <url>
+    <loc>https://hesaflow.softlydesign.com/blog</loc>
+  </url>
+  <url>
+    <loc>https://hesaflow.softlydesign.com/blog/lire-vos-factures-ocr-vs-ia-vision</loc>
+    <lastmod>2026-07-16</lastmod>
+  </url>
+  <url>
+    <loc>https://hesaflow.softlydesign.com/blog/automatiser-comptabilite-fournisseurs</loc>
+    <lastmod>2026-06-12</lastmod>
+  </url>
+  <url>
+    <loc>https://hesaflow.softlydesign.com/blog/ocr-vs-llm-extraction</loc>
+    <lastmod>2026-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://hesaflow.softlydesign.com/blog/configurer-webhook-hesaflow</loc>
+    <lastmod>2026-05-28</lastmod>
+  </url>
+</urlset>

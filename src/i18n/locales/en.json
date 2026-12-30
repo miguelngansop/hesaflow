@@ -1,0 +1,215 @@
+{
+  "common": {
+    "close": "Close",
+    "theme": "Theme",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "language": "Language"
+  },
+  "navigation": {
+    "features": "Features",
+    "useCases": "Use cases",
+    "blog": "Blog"
+  },
+  "auth": {
+    "login": "Sign in"
+  },
+  "footer": {
+    "tagline": "Document reading, automated for small businesses.",
+    "product": "Product",
+    "resources": "Resources",
+    "account": "Account"
+  },
+  "blog": {
+    "title": "The Hesaflow blog",
+    "all": "All posts",
+    "related": "Read next",
+    "readTime": "{{minutes}} min read"
+  },
+  "landing": {
+    "nav": {
+      "bookDemo": "Book a demo"
+    },
+    "hero": {
+      "audience": "For small businesses that handle hundreds of invoices a month",
+      "title": "How many hours does your team lose re-typing invoices?",
+      "subtitle": "Hesaflow reads the whole invoice, every line, the taxes and the references, then prepares the data for Excel or your own software. Your team only has to validate.",
+      "watchVideo": "Watch the presentation (40 s)",
+      "scroll": "Scroll"
+    },
+    "benefits": {
+      "ownDocuments": "Demo on your real invoices",
+      "noCommitment": "30 minutes, no commitment",
+      "support": "Guided setup"
+    },
+    "tools": "CSV export, API and webhooks: data ready for your tools",
+    "reasons": {
+      "badge": "Why automate",
+      "title": "More volume, the same team",
+      "subtitle": "Data entry eats up the day. Automate it, and keep human judgment where it matters.",
+      "reading": {
+        "title": "The whole invoice, line by line",
+        "description": "Freight, fuel surcharge, extra fees, GST and QST: Hesaflow reads every line and puts it in the fields you chose. Nobody has to re-type anything."
+      },
+      "checks": {
+        "title": "Doubtful cases are flagged",
+        "description": "A required field is missing or the reading is uncertain? The document is marked “to review” and the passage is highlighted. Nothing is made up to fill a gap."
+      },
+      "volume": {
+        "title": "Whole batches in one go",
+        "description": "Drop several documents at once and carry on with your work. Each one is read in the background, then waits for your validation."
+      }
+    },
+    "platform": {
+      "badge": "Complete platform",
+      "title": "From the document you receive to your software",
+      "subtitle": "Intake, reading, validation and delivery of the data: the full path of an invoice.",
+      "intake": {
+        "title": "Two ways to send your documents",
+        "description": "Drag your PDFs and photos into the app, one by one or in batches. Or send them from another program with the API."
+      },
+      "tracking": {
+        "title": "Clear tracking",
+        "description": "Received, read, validated or failed: you know where each document stands."
+      },
+      "review": {
+        "title": "Human validation",
+        "description": "The document and the values are side by side. Your team corrects them if needed, then validates."
+      },
+      "delivery": {
+        "title": "Data delivered to your tools",
+        "description": "Export a CSV file, read the data with the API or receive it by webhook as soon as a document has been read."
+      }
+    },
+    "useCases": {
+      "badge": "Use cases",
+      "title": "Built for your industry",
+      "subtitle": "Transport, distribution, accounting: different documents, one way of working."
+    },
+    "blog": {
+      "badge": "Blog",
+      "title": "Resources and guides",
+      "subtitle": "How automated reading works, and how to make the most of it.",
+      "all": "See all posts"
+    },
+    "cta": {
+      "title": "See Hesaflow work on your own invoices",
+      "subtitle": "A 30-minute demo: you bring a few invoices, we set up the extraction in front of you and you leave with the data."
+    },
+    "footer": {
+      "copyright": "© {{year}} Hesaflow"
+    },
+    "visuals": {
+      "read": "Read",
+      "toReview": "To review",
+      "invoice": {
+        "file": "carrier-invoice.pdf",
+        "data": "Structured data",
+        "freight": "Freight Montréal → Québec",
+        "fuel": "Fuel surcharge 24%",
+        "waiting": "Waiting time, 45 min",
+        "taxes": "GST and QST"
+      },
+      "fields": {
+        "number": "Invoice no.",
+        "total": "Total",
+        "dueDate": "Due date"
+      },
+      "batch": {
+        "count": "documents read",
+        "done": "Batch complete"
+      },
+      "upload": {
+        "drop": "Drop your documents here"
+      },
+      "activity": {
+        "received": "New document received",
+        "extracted": "Reading complete",
+        "validated": "Invoice validated"
+      },
+      "review": {
+        "validate": "Validate",
+        "validated": "Validated"
+      },
+      "delivery": {
+        "document": "Document",
+        "erp": "Your ERP",
+        "accounting": "Accounting",
+        "spreadsheet": "Excel (CSV)"
+      }
+    }
+  },
+  "demoRequest": {
+    "title": "Book a personalized demo",
+    "subtitle": "A 30-minute demo on your own invoices, not a slideshow.",
+    "intro": "Tell us how you handle invoices: we set Hesaflow up for your situation and show it on your own documents.",
+    "required": "required",
+    "select": "Select…",
+    "submit": "Send my request",
+    "submitting": "Sending…",
+    "privacy": "Your answers are only used to prepare your demo.",
+    "failed": "Your request could not be sent. Please try again in a moment.",
+    "writeUs": "Write to us instead:",
+    "mailSubject": "Hesaflow demo request",
+    "sent": {
+      "title": "Request sent!",
+      "acknowledged": "An acknowledgement is on its way to your inbox. We will write to you to agree on a time.",
+      "received": "We have received it and will write to you to agree on a time."
+    },
+    "fields": {
+      "name": "Your name",
+      "company": "Company",
+      "email": "Work email",
+      "phone": "Phone",
+      "volume": "Documents handled per month",
+      "system": "Accounting system",
+      "channel": "How they arrive",
+      "team": "People who handle the documents",
+      "doc_types": "Types of documents",
+      "notes": "Process and pain points"
+    },
+    "placeholders": {
+      "name": "First and last name",
+      "company": "Your company",
+      "email": "you@company.com",
+      "phone": "514 555-0123",
+      "notes": "What you type in, the errors that come back, who validates…"
+    },
+    "options": {
+      "volume": [
+        "Under 100",
+        "100 to 300",
+        "300 to 1,000",
+        "Over 1,000"
+      ],
+      "system": [
+        "Acomba",
+        "QuickBooks",
+        "Sage",
+        "Excel",
+        "Odoo",
+        "In-house software or ERP",
+        "Other"
+      ],
+      "channel": [
+        "By email (PDF)",
+        "Paper, scanned in house",
+        "Supplier portal",
+        "A mix of all these"
+      ],
+      "team": [
+        "1 person",
+        "2 to 3 people",
+        "4 people or more"
+      ],
+      "doc_types": [
+        "Supplier invoices",
+        "Carrier invoices",
+        "Delivery notes, bills of lading",
+        "Purchase orders",
+        "Receipts and expense reports",
+        "Other"
+      ]
+    }
+  }
+}

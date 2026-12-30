@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Screens that need an account
+Disallow: /account
+Disallow: /auth
+Disallow: /background-jobs
+Disallow: /instances
+Disallow: /login
+Disallow: /pricing
+Disallow: /templates
+
+Sitemap: https://hesaflow.softlydesign.com/sitemap.xml

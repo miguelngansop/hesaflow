@@ -1,0 +1,31 @@
+# Runtime dependencies, pinned: the same versions run in tests and in production.
+
+# API
+fastapi==0.170.5
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Database
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg2-binary==2.9.13
+
+# Background tasks and rate limits
+celery==5.7.0
+redis==8.2.1
+
+# Documents
+pymupdf==2.3
+pillow==13.0.0
+
+# AI providers
+anthropic==2.25.0
+openai==3.76.1
+
+# Auth, payments, HTTP
+PyJWT[crypto]==2.15.1
+cryptography==51.0.1
+httpx==0.29.0
+stripe==17.2.0

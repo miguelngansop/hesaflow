@@ -1,0 +1,215 @@
+{
+  "common": {
+    "close": "Fermer",
+    "theme": "Thème",
+    "lightMode": "Mode clair",
+    "darkMode": "Mode sombre",
+    "language": "Langue"
+  },
+  "navigation": {
+    "features": "Fonctionnalités",
+    "useCases": "Cas d'usage",
+    "blog": "Blog"
+  },
+  "auth": {
+    "login": "Se connecter"
+  },
+  "footer": {
+    "tagline": "La lecture de documents, automatisée pour les PME.",
+    "product": "Produit",
+    "resources": "Ressources",
+    "account": "Compte"
+  },
+  "blog": {
+    "title": "Le blog Hesaflow",
+    "all": "Tous les articles",
+    "related": "À lire aussi",
+    "readTime": "{{minutes}} min de lecture"
+  },
+  "landing": {
+    "nav": {
+      "bookDemo": "Réserver une démo"
+    },
+    "hero": {
+      "audience": "Pour les PME qui traitent des centaines de factures par mois",
+      "title": "Combien d'heures votre équipe perd-elle à recopier des factures ?",
+      "subtitle": "Hesaflow lit la facture au complet, chaque ligne, les taxes et les références, puis prépare les données pour Excel ou votre logiciel. Votre équipe ne fait plus que valider.",
+      "watchVideo": "Voir la présentation (40 s)",
+      "scroll": "Défilez"
+    },
+    "benefits": {
+      "ownDocuments": "Démo sur vos vraies factures",
+      "noCommitment": "30 minutes, sans engagement",
+      "support": "Mise en route accompagnée"
+    },
+    "tools": "Export CSV, API et webhooks : des données prêtes pour vos outils",
+    "reasons": {
+      "badge": "Pourquoi automatiser",
+      "title": "Plus de volume, la même équipe",
+      "subtitle": "La saisie dévore les journées. Automatisez-la et gardez le jugement humain là où il compte.",
+      "reading": {
+        "title": "La facture au complet, ligne par ligne",
+        "description": "Transport, surcharge carburant, frais accessoires, TPS et TVQ : Hesaflow lit chaque ligne et la range dans les champs que vous avez choisis. Personne ne retape quoi que ce soit."
+      },
+      "checks": {
+        "title": "Les cas douteux sont signalés",
+        "description": "Un champ obligatoire manque ou la lecture est incertaine ? Le document est marqué « à vérifier » et le passage lu est surligné. Rien n'est inventé pour remplir un vide."
+      },
+      "volume": {
+        "title": "Des lots entiers d'un seul coup",
+        "description": "Déposez plusieurs documents à la fois et continuez votre travail. Chacun est lu en arrière-plan, puis attend votre validation."
+      }
+    },
+    "platform": {
+      "badge": "Plateforme complète",
+      "title": "Du document reçu à votre logiciel",
+      "subtitle": "Réception, lecture, validation et livraison des données : le circuit complet d'une facture.",
+      "intake": {
+        "title": "Deux façons d'envoyer vos documents",
+        "description": "Glissez vos PDF et vos photos dans l'application, un par un ou par lot. Ou envoyez-les depuis un autre programme avec l'API."
+      },
+      "tracking": {
+        "title": "Un suivi clair",
+        "description": "Reçu, lu, validé ou en erreur : vous savez où en est chaque document."
+      },
+      "review": {
+        "title": "Une validation humaine",
+        "description": "Le document et les valeurs lues sont côte à côte. Votre équipe corrige au besoin, puis valide."
+      },
+      "delivery": {
+        "title": "Des données livrées à vos outils",
+        "description": "Exportez un fichier CSV, lisez les données avec l'API ou recevez-les par webhook dès qu'un document est lu."
+      }
+    },
+    "useCases": {
+      "badge": "Cas d'usage",
+      "title": "Conçu pour votre secteur",
+      "subtitle": "Transport, distribution, comptabilité : des documents différents, une même façon de travailler."
+    },
+    "blog": {
+      "badge": "Blog",
+      "title": "Ressources et guides",
+      "subtitle": "Comment fonctionne la lecture automatique, et comment en tirer parti.",
+      "all": "Voir tous les articles"
+    },
+    "cta": {
+      "title": "Voyez Hesaflow travailler sur vos propres factures",
+      "subtitle": "Une démo de 30 minutes : vous apportez quelques factures, nous configurons l'extraction devant vous et vous repartez avec les données."
+    },
+    "footer": {
+      "copyright": "© {{year}} Hesaflow"
+    },
+    "visuals": {
+      "read": "Lu",
+      "toReview": "À vérifier",
+      "invoice": {
+        "file": "facture-transporteur.pdf",
+        "data": "Données structurées",
+        "freight": "Transport Montréal → Québec",
+        "fuel": "Surcharge carburant 24 %",
+        "waiting": "Attente, 45 min",
+        "taxes": "TPS et TVQ"
+      },
+      "fields": {
+        "number": "N° de facture",
+        "total": "Total",
+        "dueDate": "Échéance"
+      },
+      "batch": {
+        "count": "documents lus",
+        "done": "Lot terminé"
+      },
+      "upload": {
+        "drop": "Glissez vos documents ici"
+      },
+      "activity": {
+        "received": "Nouveau document reçu",
+        "extracted": "Lecture terminée",
+        "validated": "Facture validée"
+      },
+      "review": {
+        "validate": "Valider",
+        "validated": "Validé"
+      },
+      "delivery": {
+        "document": "Document",
+        "erp": "Votre ERP",
+        "accounting": "Comptabilité",
+        "spreadsheet": "Excel (CSV)"
+      }
+    }
+  },
+  "demoRequest": {
+    "title": "Réserver une démo personnalisée",
+    "subtitle": "Une démo de 30 minutes sur vos propres factures, pas un diaporama.",
+    "intro": "Parlez-nous de votre traitement de factures : nous configurons Hesaflow pour votre réalité et vous le montrons sur vos propres documents.",
+    "required": "obligatoire",
+    "select": "Sélectionnez…",
+    "submit": "Envoyer ma demande",
+    "submitting": "Envoi en cours…",
+    "privacy": "Vos réponses servent uniquement à préparer votre démo.",
+    "failed": "Votre demande n'a pas pu être envoyée. Réessayez dans un instant.",
+    "writeUs": "Écrivez-nous plutôt :",
+    "mailSubject": "Demande de démo Hesaflow",
+    "sent": {
+      "title": "Demande envoyée !",
+      "acknowledged": "Un accusé de réception vient de vous être envoyé par courriel. Nous vous écrirons pour convenir d'un moment.",
+      "received": "Nous l'avons bien reçue et vous écrirons pour convenir d'un moment."
+    },
+    "fields": {
+      "name": "Votre nom",
+      "company": "Entreprise",
+      "email": "Courriel professionnel",
+      "phone": "Téléphone",
+      "volume": "Documents traités par mois",
+      "system": "Système comptable",
+      "channel": "Canal de réception",
+      "team": "Personnes qui traitent les documents",
+      "doc_types": "Types de documents",
+      "notes": "Processus et irritants"
+    },
+    "placeholders": {
+      "name": "Prénom Nom",
+      "company": "Nom de votre entreprise",
+      "email": "vous@entreprise.com",
+      "phone": "514 555-0123",
+      "notes": "Les informations que vous saisissez, les erreurs qui reviennent, qui valide…"
+    },
+    "options": {
+      "volume": [
+        "Moins de 100",
+        "100 à 300",
+        "300 à 1 000",
+        "Plus de 1 000"
+      ],
+      "system": [
+        "Acomba",
+        "QuickBooks",
+        "Sage",
+        "Excel",
+        "Odoo",
+        "Logiciel interne ou ERP",
+        "Autre"
+      ],
+      "channel": [
+        "Par courriel (PDF)",
+        "Papier, numérisé chez nous",
+        "Portail fournisseur",
+        "Un mélange de tout ça"
+      ],
+      "team": [
+        "1 personne",
+        "2 à 3 personnes",
+        "4 personnes et plus"
+      ],
+      "doc_types": [
+        "Factures fournisseurs",
+        "Factures de transporteurs",
+        "Bons de livraison, connaissements",
+        "Bons de commande",
+        "Reçus et notes de frais",
+        "Autre"
+      ]
+    }
+  }
+}

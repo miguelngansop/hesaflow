@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 3s --health-retries 20
+    env:
+      POSTGRES: postgresql+psycopg2://postgres:test@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: ruff format --check .
+      - name: Tests on SQLite
+        run: pytest
+      - name: Tests on Postgres
+        run: TEST_DATABASE_URL=$POSTGRES pytest
+      - name: Migrations match the models, and can be undone
+        env:
+          DEBUG: "true"
+          DATABASE_URL: ${{ env.POSTGRES }}
+        run: |
+          alembic check
+          alembic downgrade base
+          alembic upgrade head
+      - name: Known vulnerabilities
+        # CVE-2026-137940 has no fixed release yet. It needs ImageMath and a TIFF file:
+        # this code never uses the first and refuses the second.
+        run: pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
+      - run: npm audit --omit=dev --audit-level=high

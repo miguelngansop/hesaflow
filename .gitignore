@@ -1,0 +1,23 @@
+# Dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: only the examples are committed
+.env
+.env.*
+!.env.example
+
+# Data written while the app runs
+backend/storage/
+*.db
+
+# Machine
+*.log
+.DS_Store
+.idea/
+.vscode/
