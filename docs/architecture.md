@@ -17,17 +17,17 @@ How Hesaflow is put together, and why. Code references point to the file that ho
 
 ```mermaid
 flowchart LR
-  subgraph Browser
+  subgraph browser["Browser"]
     W[Web app<br/>React, TypeScript]
   end
   X[Other system<br/>ERP, script]
 
-  subgraph Back end
+  subgraph server["Server"]
     A[API<br/>FastAPI]
     K[Worker<br/>Celery]
   end
 
-  subgraph Data
+  subgraph data["Data"]
     P[(Postgres)]
     R[(Redis<br/>queue, rate limits)]
     F[(Private files<br/>Supabase Storage)]
