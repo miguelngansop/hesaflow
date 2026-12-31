@@ -1,8 +1,10 @@
 # Hesaflow
 
-**Send an invoice as a PDF or a photo, get checked, structured data for your accounting tools.**
+**Send a document as a PDF or a photo, get checked, structured data for your business tools.**
 
-You describe the fields you need once. Hesaflow reads each document with a vision model, shows where every value was found, and flags what a person should look at. Results go out through an API and signed webhooks.
+You choose the fields to read, so Hesaflow is not tied to one kind of document: invoices, receipts, purchase orders. It reads each document with a vision model, shows where every value was found, and flags what a person should look at. Results go out through an API and signed webhooks.
+
+The examples below use invoices.
 
 [![CI](https://github.com/miguelngansop/hesaflow/actions/workflows/ci.yml/badge.svg)](https://github.com/miguelngansop/hesaflow/actions/workflows/ci.yml)
 
